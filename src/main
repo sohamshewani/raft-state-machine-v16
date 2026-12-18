@@ -1,0 +1,26 @@
+/*
+ * Entry point for the raft-state-machine application
+ */
+#include <stdio.h>
+#include <stdlib.h>
+#include "include/raft_types.h"
+
+int main(int argc, char *argv[])
+{
+	// Example usage: Initialize and run the raft state machine
+	// Note: This is a placeholder for actual main logic
+	printf("Raft State Machine Application Starting\n");
+
+	// Initialize raft state machine
+	// raft_state_machine_init();
+
+	// Run the raft state machine
+	// raft_state_machine_run();
+
+	// Cleanup
+	// raft_state_machine_cleanup();
+
+	printf("Raft State Machine Application Terminating\n");
+
+	return 0;
+}

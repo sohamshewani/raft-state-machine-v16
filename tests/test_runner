@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Entry point for running tests
+make test
